@@ -1,0 +1,451 @@
+/* * {
+  margin: 0;
+  padding: 0;
+}
+.background {
+  width: 100%;
+  height: 520px;
+  background-color: lightgrey;
+}
+.container {
+  height: 70vh;
+  width: 86%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-left: 90px;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.photos {
+  position: relative;
+  color: white;
+  text-align: center;
+  max-width: 700px;
+}
+
+.photos h1 {
+  font-size: 48px;
+}
+
+.photos p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.photos button {
+  padding: 12px 30px;
+  background: rgba(255, 255, 255, 0);
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border: 1px solid white;
+  border-radius: 0px;
+}
+
+.photos button:hover {
+  background-color: white;
+  color: rgb(255, 140, 0);
+}
+
+.dots {
+  position: absolute;
+  bottom: 40px;
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.dot {
+  width: 100px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.activeDot {
+  background: #fff;
+  transform: scale(1);
+}
+
+
+.progressWrapper {
+  position: absolute;
+  bottom: 20px;
+  width: 100px;
+  height: 5px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  z-index: 2;
+}
+
+.progressBar {
+  height: 100%;
+  border-radius: 10px;
+  background: #fff;
+  transition: width 0.1s linear;
+}
+
+
+@media (max-width: 1280px) {
+  .container {
+    width: 90%;
+    margin-left: 60px;
+  }
+
+  .photos h1 {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .container {
+    margin-left: 40px;
+  }
+
+  .photos h1 {
+    font-size: 40px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 90px;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .container {
+    height: 65vh;
+    margin-left: 30px;
+  }
+
+  .photos h1 {
+    font-size: 36px;
+  }
+
+  .photos p {
+    font-size: 16px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 80px;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    width: 94%;
+    margin-left: 20px;
+  }
+
+  .photos h1 {
+    font-size: 32px;
+  }
+
+  .dots {
+    bottom: 35px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    height: 60vh;
+    margin-left: 15px;
+  }
+
+  .photos h1 {
+    font-size: 28px;
+  }
+
+  .photos p {
+    font-size: 15px;
+  }
+
+  .photos button {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 70px;
+  }
+}
+
+
+@media (max-width: 640px) {
+  .container {
+    height: 55vh;
+  }
+
+  .photos h1 {
+    font-size: 24px;
+  }
+
+  .dots {
+    bottom: 30px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 60px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .background {
+    height: 450px;
+  }
+
+  .container {
+    width: 96%;
+    margin-left: 8px;
+    height: 50vh;
+  }
+
+  .photos h1 {
+    font-size: 20px;
+  }
+
+  .photos p {
+    font-size: 14px;
+  }
+
+  .photos button {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 50px;
+  }
+}
+
+
+@media (max-width: 420px) {
+  .container {
+    height: 48vh;
+  }
+
+  .photos h1 {
+    font-size: 18px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 44px;
+  }
+}
+
+
+@media (max-width: 360px) {
+  .container {
+    height: 45vh;
+    margin-left: 5px;
+  }
+
+  .photos h1 {
+    font-size: 16px;
+  }
+
+  .photos p {
+    font-size: 12.5px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 38px;
+  }
+}
+
+
+@media (max-width: 320px) {
+  .container {
+    height: 42vh;
+  }
+
+  .photos h1 {
+    font-size: 15px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 32px;
+  }
+}
+
+
+@media (max-width: 280px) {
+  .photos h1 {
+    font-size: 14px;
+  }
+
+  .photos p {
+    font-size: 11px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 28px;
+  }
+}
+
+
+@media (max-width: 250px) {
+  .photos h1 {
+    font-size: 13px;
+  }
+
+  .photos button {
+    padding: 6px 14px;
+    font-size: 11px;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 24px;
+  }
+} */
+
+
+
+
+
+
+
+.background {
+  width: 100%;
+  background: #eee;
+  padding: 40px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  height: 70vh;
+  margin: auto;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.photos {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 700px;
+  padding: 0 15px;
+}
+
+.photos h1 {
+  font-size: clamp(20px, 4vw, 48px);
+}
+
+.photos p {
+  font-size: clamp(14px, 2vw, 18px);
+  margin: 15px 0;
+}
+
+.photos button {
+  padding: 12px 30px;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  cursor: pointer;
+}
+
+.photos button:hover {
+  background: white;
+  color: orange;
+}
+
+/* DOTS */
+.dots {
+  position: absolute;
+  bottom: 45px;
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+
+.dot {
+  width: 80px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.activeDot {
+  background: white;
+}
+
+/* PROGRESS */
+.progressWrapper {
+  position: absolute;
+  bottom: 25px;
+  width: 80px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  z-index: 3;
+}
+
+.progressBar {
+  height: 100%;
+  background: white;
+  transition: width 0.1s linear;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    height: 55vh;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 55px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    height: 50vh;
+  }
+
+  .dot,
+  .progressWrapper {
+    width: 40px;
+  }
+}
+

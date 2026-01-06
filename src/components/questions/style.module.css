@@ -1,0 +1,206 @@
+/* *{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 50px;
+}
+
+.signLeft{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-color: black;
+    margin-left: 43%;
+    margin-top: 90px;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.signLeft::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgb(255, 140, 0) 0%, rgb(255, 140, 0) 60%, transparent 100%);
+    transform: scale(0);
+    transition: transform 0.5s ease;
+    z-index: -1;
+}
+
+.container:hover .signLeft::before{
+    transform: scale(1);
+}
+
+.scrollTitle{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 200%; 
+    transform: translateY(-50%);
+    display: flex;
+    z-index: 1; 
+}
+.movingText{
+    white-space: nowrap;
+    font-size: 120px;
+    margin-top: 150px;
+    color: rgb(190, 190, 190);
+    margin-right: 30px; 
+    animation: marquee 10s linear infinite;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+}
+
+.container:hover .movingText{
+    color: black;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); } 
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}*/
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  position: relative;
+  margin-top: 50px;
+}
+
+/* ===== CENTER CIRCLE ===== */
+.signLeft {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background-color: black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  z-index: 2;
+}
+
+.signLeft::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgb(255, 140, 0) 0%,
+    rgb(255, 140, 0) 60%,
+    transparent 100%
+  );
+  transform: scale(0);
+  transition: transform 0.5s ease;
+  z-index: -1;
+}
+
+.container:hover .signLeft::before {
+  transform: scale(1);
+}
+
+/* ===== SCROLL TEXT ===== */
+.scrollTitle {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: max-content;
+  display: flex;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.movingText {
+  white-space: nowrap;
+  font-size: 120px;
+  color: rgb(190, 190, 190);
+  margin-right: 40px;
+  animation: marquee 10s linear infinite;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+}
+
+.container:hover .movingText {
+  color: black;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== ICON ===== */
+.icon {
+  width: 60px;
+  height: 60px;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .movingText {
+    font-size: 90px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .container {
+    min-height: 300px;
+  }
+
+  .signLeft {
+    width: 120px;
+    height: 120px;
+  }
+
+  .icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .movingText {
+    font-size: 60px;
+  }
+}
+

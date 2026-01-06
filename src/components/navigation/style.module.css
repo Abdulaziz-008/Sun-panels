@@ -1,0 +1,497 @@
+/** @format */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  height: 151px;
+  background-color: lightgrey;
+  margin-top: 0px;
+}
+
+.headerComment {
+  width: 100%;
+  height: 32px;
+  background-color: lightgrey;
+  color: grey;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001; /* navigationdan yuqori bo‘lishi uchun */
+}
+
+.headerComment p {
+  font-size: 18px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+.navigation {
+  width: 100%;
+  height: 120px;
+  background-color: #fff;
+  display: flex;
+  color: black;
+  justify-content: space-between;
+
+  position: fixed; /* ekran yuqorisiga yopishtirish */
+  top: 31px; /* headerComment balandligi hisobga olinadi */
+  left: 0;
+  z-index: 1000; /* rasmlardan va boshqa elementlardan ustun bo‘lishi uchun */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* biroz soya berish uchun */
+}
+
+.mainLogo {
+  width: 10%;
+  height: 100px;
+  /* background-color: grey; */
+  margin-left: 90px;
+}
+
+.mainLogo img {
+  width: 100%;
+}
+
+.uls {
+  margin-right: 140px;
+}
+
+.uls ul {
+  display: flex;
+  gap: 30px;
+  text-decoration: none;
+  list-style: none;
+  font-size: 19px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.uls li {
+  margin-top: 50px;
+  cursor: pointer;
+}
+
+.uls button {
+  width: 170px;
+  height: 50px;
+  border-radius: 0;
+  margin-top: 40px;
+  color: white;
+  background-color: rgb(255, 98, 0);
+}
+
+.uls button:hover {
+  color: rgb(255, 89, 0);
+  background-color: white;
+  border-color: rgb(255, 89, 0);
+}
+
+
+
+
+
+/* responsive */
+
+@media (max-width: 1024px) {
+  .mainLogo {
+    width: 14%;
+    margin-left: 40px;
+  }
+
+  .uls {
+    margin-right: 40px;
+  }
+
+  .uls ul {
+    gap: 20px;
+    font-size: 17px;
+  }
+
+  .uls button {
+    width: 150px;
+  }
+}
+
+/* ================= MOBILE (≤768px) ================= */
+
+@media (max-width: 768px) {
+  .navigation {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .mainLogo {
+    width: 30%;
+    margin-left: 20px;
+  }
+
+  .uls {
+    margin-right: 20px;
+  }
+
+  .uls ul {
+    gap: 12px;
+    font-size: 15px;
+  }
+
+  .uls li {
+    margin-top: 30px;
+  }
+
+  .uls button {
+    width: 120px;
+    height: 40px;
+    margin-top: 25px;
+    font-size: 14px;
+  }
+}
+
+/* ================= 1280px ================= */
+
+@media (max-width: 1280px) {
+  .mainLogo {
+    margin-left: 70px;
+  }
+
+  .uls {
+    margin-right: 100px;
+  }
+
+  .uls ul {
+    gap: 26px;
+    font-size: 18px;
+  }
+}
+
+/* ================= 1150px ================= */
+
+@media (max-width: 1150px) {
+  .mainLogo {
+    margin-left: 50px;
+  }
+
+  .uls {
+    margin-right: 70px;
+  }
+
+  .uls ul {
+    gap: 22px;
+    font-size: 17px;
+  }
+
+  .uls button {
+    width: 155px;
+  }
+}
+
+/* ================= 1024px ================= */
+
+@media (max-width: 1024px) {
+  .mainLogo {
+    width: 120px;
+    margin-left: 40px;
+  }
+
+  .uls {
+    margin-right: 50px;
+  }
+
+  .uls ul {
+    gap: 18px;
+    font-size: 16px;
+  }
+
+  .uls li {
+    margin-top: 45px;
+  }
+
+  .uls button {
+    width: 145px;
+    height: 46px;
+    margin-top: 42px;
+  }
+}
+
+/* ================= 900px ================= */
+
+@media (max-width: 900px) {
+  .mainLogo {
+    width: 110px;
+    margin-left: 30px;
+  }
+
+  .uls {
+    margin-right: 30px;
+  }
+
+  .uls ul {
+    gap: 14px;
+    font-size: 15px;
+  }
+
+  .uls button {
+    width: 130px;
+  }
+}
+
+/* ================= 768px ================= */
+
+@media (max-width: 768px) {
+  .navigation {
+    height: 110px;
+  }
+
+  .mainLogo {
+    width: 100px;
+    margin-left: 20px;
+  }
+
+  .uls {
+    margin-right: 20px;
+  }
+
+  .uls ul {
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .uls li {
+    margin-top: 42px;
+  }
+
+  .uls button {
+    width: 115px;
+    height: 42px;
+    margin-top: 40px;
+  }
+}
+
+/* ================= 640px ================= */
+
+@media (max-width: 640px) {
+  .headerComment p {
+    font-size: 15px;
+  }
+
+  .uls ul {
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .uls button {
+    width: 105px;
+  }
+}
+
+/* ================= 480px ================= */
+
+@media (max-width: 480px) {
+  .headerComment p {
+    font-size: 14px;
+  }
+
+  .mainLogo {
+    width: 90px;
+    margin-left: 15px;
+  }
+
+  .uls ul {
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .uls button {
+    width: 95px;
+    height: 38px;
+    font-size: 12px;
+  }
+}
+
+
+
+
+/* ================= 420px ================= */
+
+@media (max-width: 420px) {
+  .headerComment p {
+    font-size: 13px;
+  }
+
+  .navigation {
+    height: 105px;
+  }
+
+  .mainLogo {
+    width: 85px;
+    margin-left: 12px;
+  }
+
+  .uls {
+    margin-right: 12px;
+  }
+
+  .uls ul {
+    gap: 5px;
+    font-size: 11.5px;
+  }
+
+  .uls li {
+    margin-top: 40px;
+  }
+
+  .uls button {
+    width: 90px;
+    height: 36px;
+    font-size: 11px;
+  }
+}
+
+/* ================= 360px ================= */
+
+@media (max-width: 360px) {
+  .headerComment p {
+    font-size: 12px;
+  }
+
+  .navigation {
+    height: 100px;
+  }
+
+  .mainLogo {
+    width: 75px;
+    margin-left: 10px;
+  }
+
+  .uls {
+    margin-right: 10px;
+  }
+
+  .uls ul {
+    gap: 4px;
+    font-size: 11px;
+  }
+
+  .uls li {
+    margin-top: 38px;
+  }
+
+  .uls button {
+    width: 82px;
+    height: 34px;
+    font-size: 10.5px;
+  }
+}
+
+/* ================= 320px ================= */
+
+@media (max-width: 320px) {
+  .headerComment p {
+    font-size: 11px;
+  }
+
+  .navigation {
+    height: 95px;
+  }
+
+  .mainLogo {
+    width: 68px;
+    margin-left: 8px;
+  }
+
+  .uls {
+    margin-right: 8px;
+  }
+
+  .uls ul {
+    gap: 3px;
+    font-size: 10px;
+  }
+
+  .uls li {
+    margin-top: 36px;
+  }
+
+  .uls button {
+    width: 75px;
+    height: 32px;
+    font-size: 10px;
+  }
+}
+
+/* ================= 280px ================= */
+
+@media (max-width: 280px) {
+  .headerComment p {
+    font-size: 10px;
+  }
+
+  .navigation {
+    height: 90px;
+  }
+
+  .mainLogo {
+    width: 60px;
+    margin-left: 6px;
+  }
+
+  .uls {
+    margin-right: 6px;
+  }
+
+  .uls ul {
+    gap: 2px;
+    font-size: 9px;
+  }
+
+  .uls li {
+    margin-top: 34px;
+  }
+
+  .uls button {
+    width: 68px;
+    height: 30px;
+    font-size: 9px;
+  }
+}
+
+/* ================= 250px ================= */
+
+@media (max-width: 250px) {
+  .headerComment p {
+    font-size: 9px;
+  }
+
+  .navigation {
+    height: 85px;
+  }
+
+  .mainLogo {
+    width: 55px;
+    margin-left: 5px;
+  }
+
+  .uls {
+    margin-right: 5px;
+  }
+
+  .uls ul {
+    gap: 1px;
+    font-size: 8.5px;
+  }
+
+  .uls li {
+    margin-top: 32px;
+  }
+
+  .uls button {
+    width: 60px;
+    height: 28px;
+    font-size: 8.5px;
+  }
+}

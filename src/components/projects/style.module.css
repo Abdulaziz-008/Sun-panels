@@ -1,0 +1,472 @@
+/* * {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 86%;
+  height: 900px;
+  margin-left: 90px;
+}
+
+.projectsTitle {
+  width: 100%;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.projectsTitle h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: black;
+}
+
+.cards {
+  width: 100%;
+  height: 550px;
+}
+
+.cards h1{
+  font-size: 25px;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: black;
+}
+
+.cards p{
+  font-size: 23px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: black;
+}
+
+.card1st {
+  width: 49%;
+  height: 250px;
+  background-color: #fff;
+  margin-right: 20px;
+  display: flex;
+}
+
+.card1stImg {
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card1st img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card1st img:hover {
+  transform: scale(1.07);
+}
+
+.topTitle {
+  width: 90px;
+  height: 35px;
+  background-color: red;
+  position: absolute;
+  top: 10%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.topTitle p {
+  font-size: 19px;
+  font-weight: 500;
+  margin-top: 2px;
+  margin-left: 9px;
+  color: white;
+}
+
+.card2nd {
+  width: 49%;
+  height: 250px;
+  background-color: white;
+  display: flex;
+}
+
+.card2ndImg {
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card2nd img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card2nd img:hover {
+  transform: scale(1.07);
+}
+
+.card3rd {
+  width: 49%;
+  height: 250px;
+  background-color: white;
+  margin-right: 20px;
+  display: flex;
+}
+
+.card3rdImg {
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card3rd img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card3rd img:hover {
+  transform: scale(1.07);
+}
+
+.card4th {
+  width: 49%;
+  height: 250px;
+  background-color: white;
+  display: flex;
+}
+
+.card4thImg {
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card4th img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card4th img:hover {
+  transform: scale(1.07);
+}
+
+.card1st, .card2nd, .card3rd, .card4th {
+  cursor: pointer;
+}
+
+.card1stImg, .card2ndImg, .card3rdImg, .card4thImg{
+  overflow: hidden;
+}
+
+.card1st:hover .card1stImg img , .card2nd:hover .card2ndImg img, .card3rd:hover .card3rdImg img, .card4th:hover .card4thImg img {
+  transform: scale(1.07);
+}
+
+.cardsTop {
+  width: 100%;
+  height: 300px;
+  display: flex;
+}
+
+.cardsBottom {
+  width: 100%;
+  height: 300px;
+  display: flex;
+}
+
+.card1stComment,
+.card2ndComment,
+.card3rdComment,
+.card4thComment {
+  width: 400px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.card1stComment h1,
+.card2ndComment h1,
+.card3rdComment h1,
+.card4thComment h1 {
+  font-size: 28px;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.card1stComment p,
+.card2ndComment p,
+.card3rdComment p,
+.card4thComment p {
+  font-size: 17px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  margin-top: 30px;
+}
+
+.card1stComment button,
+.card3rdComment button,
+.card4thComment button {
+  margin-top: 40px;
+  font-size: 20px;
+  border: none;
+  color: rgb(255, 140, 0);
+  background-color: #fff;
+}
+
+.card2ndComment button{
+  margin-top: 40px;
+  font-size: 20px;
+  border: none;
+  color: rgb(255, 140, 0);
+  background-color: #fff;
+}
+
+.projectBtn button{
+  width: 150px;
+  height: 50px;
+  border-color: rgb(255, 140, 0);
+  color: rgb(255, 140, 0);
+  background-color: #fff;
+  border-radius: 0px;
+  margin-top: 57px;
+  margin-left: 570px;
+}
+
+.projectBtn button:hover{
+  background-color: rgb(255, 140, 0);
+  color: #fff;
+} */
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 86%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+/* ===== TITLE ===== */
+.projectsTitle {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.projectsTitle h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: black;
+}
+
+/* ===== CARDS WRAPPER ===== */
+.cards {
+  width: 100%;
+}
+
+/* ===== TOP & BOTTOM ===== */
+.cardsTop,
+.cardsBottom {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+/* ===== CARD BASE ===== */
+.card1st,
+.card2nd,
+.card3rd,
+.card4th {
+  width: 49%;
+  height: 250px;
+  background-color: #fff;
+  display: flex;
+  cursor: pointer;
+}
+
+/* ===== IMAGE ===== */
+.card1stImg,
+.card2ndImg,
+.card3rdImg,
+.card4thImg {
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card1st img,
+.card2nd img,
+.card3rd img,
+.card4th img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card1st:hover img,
+.card2nd:hover img,
+.card3rd:hover img,
+.card4th:hover img {
+  transform: scale(1.07);
+}
+
+/* ===== BADGE ===== */
+.topTitle {
+  width: 90px;
+  height: 35px;
+  background-color: red;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+}
+
+.topTitle p {
+  font-size: 19px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  line-height: 35px;
+}
+
+/* ===== CONTENT ===== */
+.card1stComment,
+.card2ndComment,
+.card3rdComment,
+.card4thComment {
+  width: calc(100% - 250px);
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.card1stComment h1,
+.card2ndComment h1,
+.card3rdComment h1,
+.card4thComment h1 {
+  font-size: 28px;
+  font-weight: 500;
+  color: black;
+}
+
+.card1stComment p,
+.card2ndComment p,
+.card3rdComment p,
+.card4thComment p {
+  font-size: 17px;
+  margin-top: 25px;
+  color: black;
+}
+
+.card1stComment button,
+.card2ndComment button,
+.card3rdComment button,
+.card4thComment button {
+  margin-top: 35px;
+  font-size: 20px;
+  border: none;
+  background: transparent;
+  color: rgb(255, 140, 0);
+}
+
+/* ===== BOTTOM BUTTON ===== */
+.projectBtn {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.projectBtn button {
+  width: 150px;
+  height: 50px;
+  border: 2px solid rgb(255, 140, 0);
+  background-color: #fff;
+  color: rgb(255, 140, 0);
+  cursor: pointer;
+}
+
+.projectBtn button:hover {
+  background-color: rgb(255, 140, 0);
+  color: #fff;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .container {
+    width: 90%;
+  }
+
+  .cardsTop,
+  .cardsBottom {
+    flex-direction: column;
+  }
+
+  .card1st,
+  .card2nd,
+  .card3rd,
+  .card4th {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .projectsTitle h1 {
+    font-size: 40px;
+  }
+
+  .card1st,
+  .card2nd,
+  .card3rd,
+  .card4th {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .card1stImg,
+  .card2ndImg,
+  .card3rdImg,
+  .card4thImg {
+    width: 100%;
+    height: 200px;
+  }
+
+  .card1st img,
+  .card2nd img,
+  .card3rd img,
+  .card4th img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .card1stComment,
+  .card2ndComment,
+  .card3rdComment,
+  .card4thComment {
+    width: 100%;
+  }
+}
